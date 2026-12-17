@@ -6,6 +6,24 @@ Camel is a native, lightweight desktop GUI for the `ollama-tui` framework. It is
 
 Stack: **Qt6 Widgets and Qt Network only**. No Electron, no QWebEngine, no QML. Linux and FreeBSD first.
 
+## What Camel does
+
+Camel is a thin desktop client for the `ollama-tui --api` engine. It never runs models, tools, or context logic itself. It talks to the local HTTP API and renders the streamed reply.
+
+## Features
+
+- Native Qt6 desktop app with a VS Code-style layout: activity bar, side panel, chat, composer, and a resizable console.
+- Streams replies over NDJSON and renders Markdown (headings, lists, code blocks with Copy, links, and more).
+- Multiple backends: Ollama, OpenRouter, and OpenAI, with model lists and capability badges.
+- Attach files and images; drag and drop onto the composer.
+- Saved chats with auto-naming after the first reply.
+- Context meter that updates while you type and while a reply streams.
+- Console with timestamped, colour-coded output and command history.
+- File-change approval panel for tool writes.
+- Live system monitor (CPU, RAM, VRAM, swap) with sparklines.
+- Settings for system prompt, temperature, top-p, top-k, and context tokens.
+- Starts `ollama-tui --api` for you when it is not running.
+
 ## Trademark disclaimer
 
 Ollama is a trademark of Ollama, Inc. Camel is an independent wrapper for the Ollama-TUI framework and is not affiliated with Ollama, Inc.
@@ -184,4 +202,4 @@ XDG_DATA_HOME=/tmp/camel-real-home CAMEL_TEST_REAL=1 QT_QPA_PLATFORM=offscreen .
 
 ## License
 
-GPLv3 — see `LICENSE` if present in your distribution.
+MIT — see `LICENSE` if present in your distribution.
