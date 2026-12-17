@@ -201,6 +201,4 @@ XDG_DATA_HOME=/tmp/camel-real-home CAMEL_TEST_REAL=1 QT_QPA_PLATFORM=offscreen .
 - The GUI never blocks: all network work uses Qt signals, NDJSON bytes are buffered and split on `\n`, and each `QNetworkReply` is released with `deleteLater()`.
 - Enter sends only after `/chat` starts successfully; the input clears when the stream opens. While generating, Send becomes Stop and calls `/cancel`.
 
-## License
-
-MIT — see `LICENSE` if present in your distribution.
+## LicenGPLv3 — see `LICENSE` if present in your distribution.
