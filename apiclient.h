@@ -112,9 +112,6 @@ signals:
     void ollamaVersionReceived(const QString &version);
     void ollamaVersionFailed(const QString &message);
 
-    // ollama-tui backend version (/api/version on kBaseUrl).
-    void backendVersionReceived(int httpStatus, const QByteArray &data, const QString &error);
-
     // POST /command result. httpStatus == 404 means "not supported".
     void commandFinished(const QString &command, bool ok, int httpStatus, const QString &message);
 
@@ -135,7 +132,6 @@ public slots:
     void fetchOllamaPs();
     void fetchCloudModels(const QString &backend);
     void fetchOllamaVersion();
-    void fetchBackendVersion();
 
 private slots:
     void onChatReadyRead();

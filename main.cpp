@@ -8,7 +8,7 @@ int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("Camel"));
-    app.setApplicationVersion(QStringLiteral("0.1b"));
+    app.setApplicationVersion(QStringLiteral("0.2.0"));
     app.setOrganizationName(QStringLiteral("Camel"));
     QIcon appIcon;
     for (const int s : {16, 24, 32, 48, 64, 128, 256, 512}) {

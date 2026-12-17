@@ -1,0 +1,135 @@
+{
+  "llama": [
+    "llama",
+    "codellama"
+  ],
+  "qwen": [
+    "qwen",
+    "qwq"
+  ],
+  "gemma": [
+    "gemma",
+    "codegemma",
+    "medgemma",
+    "shieldgemma",
+    "embeddinggemma",
+    "translategemma"
+  ],
+  "mistral": [
+    "mistral",
+    "mixtral",
+    "codestral",
+    "ministral",
+    "devstral",
+    "magistral",
+    "mathstral"
+  ],
+  "deepseek": [
+    "deepseek"
+  ],
+  "phi": [
+    "phi",
+    "wizardlm",
+    "orca-mini"
+  ],
+  "granite": [
+    "granite"
+  ],
+  "smollm": [
+    "smollm"
+  ],
+  "nemotron": [
+    "nemotron"
+  ],
+  "cohere": [
+    "command-r",
+    "command-a",
+    "cohere"
+  ],
+  "aya": [
+    "aya"
+  ],
+  "yi": [
+    "yi"
+  ],
+  "falcon": [
+    "falcon"
+  ],
+  "llava": [
+    "llava",
+    "bakllava"
+  ],
+  "glm": [
+    "glm"
+  ],
+  "kimi": [
+    "kimi"
+  ],
+  "minimax": [
+    "minimax"
+  ],
+  "internlm": [
+    "internlm"
+  ],
+  "openchat": [
+    "openchat"
+  ],
+  "stability": [
+    "stablelm",
+    "stable-code",
+    "stable-beluga",
+    "stablecode"
+  ],
+  "hunyuan": [
+    "hunyuan"
+  ],
+  "exaone": [
+    "exaone"
+  ],
+  "solar": [
+    "solar"
+  ],
+  "gpt-oss": [
+    "gpt-oss"
+  ],
+  "nous": [
+    "hermes",
+    "nous-hermes",
+    "nous"
+  ],
+  "olmo": [
+    "olmo"
+  ],
+  "lfm": [
+    "lfm",
+    "liquid"
+  ],
+  "dbrx": [
+    "dbrx"
+  ],
+  "arctic": [
+    "snowflake-arctic",
+    "arctic"
+  ],
+  "baichuan": [
+    "baichuan"
+  ],
+  "ernie": [
+    "ernie"
+  ],
+  "doubao": [
+    "doubao"
+  ],
+  "amazon": [
+    "amazon",
+    "nova",
+    "ergo"
+  ],
+  "perplexity": [
+    "r1-1776",
+    "sonar"
+  ],
+  "stepfun": [
+    "step"
+  ]
+}

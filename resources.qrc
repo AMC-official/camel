@@ -1,0 +1,112 @@
+<RCC>
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file alias="fallback_models.json">resources/fallback_models.json</file>
+        <file>icons/chevron-down.png</file>
+        <file>assets/icons/camel-16.png</file>
+        <file>assets/icons/camel-24.png</file>
+        <file>assets/icons/camel-32.png</file>
+        <file>assets/icons/camel-48.png</file>
+        <file>assets/icons/camel-64.png</file>
+        <file>assets/icons/camel-128.png</file>
+        <file>assets/icons/camel-256.png</file>
+        <file>assets/icons/camel-512.png</file>
+        <file>assets/icons/camel.svg</file>
+        <file>assets/icons/models/logos.json</file>
+        <file>assets/icons/models/amazon.svg</file>
+        <file>assets/icons/models/arctic.svg</file>
+        <file>assets/icons/models/aya.svg</file>
+        <file>assets/icons/models/baichuan.svg</file>
+        <file>assets/icons/models/cohere.svg</file>
+        <file>assets/icons/models/dbrx.svg</file>
+        <file>assets/icons/models/deepseek.svg</file>
+        <file>assets/icons/models/doubao.svg</file>
+        <file>assets/icons/models/ernie.svg</file>
+        <file>assets/icons/models/exaone.svg</file>
+        <file>assets/icons/models/falcon.svg</file>
+        <file>assets/icons/models/gemma.svg</file>
+        <file>assets/icons/models/glm.svg</file>
+        <file>assets/icons/models/gpt-oss.svg</file>
+        <file>assets/icons/models/granite.svg</file>
+        <file>assets/icons/models/hunyuan.svg</file>
+        <file>assets/icons/models/internlm.svg</file>
+        <file>assets/icons/models/kimi.svg</file>
+        <file>assets/icons/models/lfm.svg</file>
+        <file>assets/icons/models/llama.svg</file>
+        <file>assets/icons/models/llava.svg</file>
+        <file>assets/icons/models/minimax.svg</file>
+        <file>assets/icons/models/mistral.svg</file>
+        <file>assets/icons/models/nemotron.svg</file>
+        <file>assets/icons/models/nous.svg</file>
+        <file>assets/icons/models/olmo.svg</file>
+        <file>assets/icons/models/openchat.svg</file>
+        <file>assets/icons/models/perplexity.svg</file>
+        <file>assets/icons/models/phi.svg</file>
+        <file>assets/icons/models/qwen.svg</file>
+        <file>assets/icons/models/smollm.svg</file>
+        <file>assets/icons/models/solar.svg</file>
+        <file>assets/icons/models/stability.svg</file>
+        <file>assets/icons/models/stepfun.svg</file>
+        <file>assets/icons/models/yi.svg</file>
+    </qresource>
+    <qresource prefix="/icons/actions">
+        <file alias="copy.svg">assets/icons/actions/copy.svg</file>
+        <file alias="edit.svg">assets/icons/actions/edit.svg</file>
+        <file alias="regenerate.svg">assets/icons/actions/regenerate.svg</file>
+        <file alias="branch.svg">assets/icons/actions/branch.svg</file>
+        <file alias="down.svg">assets/icons/actions/down.svg</file>
+        <file alias="stop.svg">assets/icons/actions/stop.svg</file>
+        <file alias="send.svg">assets/icons/actions/send.svg</file>
+        <file alias="tools.svg">assets/icons/actions/tools.svg</file>
+        <file alias="attach.svg">assets/icons/actions/attach.svg</file>
+        <file alias="thinking.svg">assets/icons/actions/thinking.svg</file>
+        <file alias="writes.svg">assets/icons/actions/writes.svg</file>
+        <file alias="save.svg">assets/icons/actions/save.svg</file>
+        <file alias="cancel.svg">assets/icons/actions/cancel.svg</file>
+        <file alias="save-settings.svg">assets/icons/actions/save-settings.svg</file>
+        <file alias="folder.svg">assets/icons/actions/folder.svg</file>
+        <file alias="minimize.svg">assets/icons/actions/minimize.svg</file>
+        <file alias="maximize.svg">assets/icons/actions/maximize.svg</file>
+        <file alias="close.svg">assets/icons/actions/close.svg</file>
+        <file alias="duplicate.svg">assets/icons/actions/duplicate.svg</file>
+        <file alias="panel-left.svg">assets/icons/actions/panel-left.svg</file>
+    </qresource>
+    <qresource prefix="/icons/models">
+        <file alias="logos.json">assets/icons/models/logos.json</file>
+        <file alias="amazon.svg">assets/icons/models/amazon.svg</file>
+        <file alias="arctic.svg">assets/icons/models/arctic.svg</file>
+        <file alias="aya.svg">assets/icons/models/aya.svg</file>
+        <file alias="baichuan.svg">assets/icons/models/baichuan.svg</file>
+        <file alias="cohere.svg">assets/icons/models/cohere.svg</file>
+        <file alias="dbrx.svg">assets/icons/models/dbrx.svg</file>
+        <file alias="deepseek.svg">assets/icons/models/deepseek.svg</file>
+        <file alias="doubao.svg">assets/icons/models/doubao.svg</file>
+        <file alias="ernie.svg">assets/icons/models/ernie.svg</file>
+        <file alias="exaone.svg">assets/icons/models/exaone.svg</file>
+        <file alias="falcon.svg">assets/icons/models/falcon.svg</file>
+        <file alias="gemma.svg">assets/icons/models/gemma.svg</file>
+        <file alias="glm.svg">assets/icons/models/glm.svg</file>
+        <file alias="gpt-oss.svg">assets/icons/models/gpt-oss.svg</file>
+        <file alias="granite.svg">assets/icons/models/granite.svg</file>
+        <file alias="hunyuan.svg">assets/icons/models/hunyuan.svg</file>
+        <file alias="internlm.svg">assets/icons/models/internlm.svg</file>
+        <file alias="kimi.svg">assets/icons/models/kimi.svg</file>
+        <file alias="lfm.svg">assets/icons/models/lfm.svg</file>
+        <file alias="llama.svg">assets/icons/models/llama.svg</file>
+        <file alias="llava.svg">assets/icons/models/llava.svg</file>
+        <file alias="minimax.svg">assets/icons/models/minimax.svg</file>
+        <file alias="mistral.svg">assets/icons/models/mistral.svg</file>
+        <file alias="nemotron.svg">assets/icons/models/nemotron.svg</file>
+        <file alias="nous.svg">assets/icons/models/nous.svg</file>
+        <file alias="olmo.svg">assets/icons/models/olmo.svg</file>
+        <file alias="openchat.svg">assets/icons/models/openchat.svg</file>
+        <file alias="perplexity.svg">assets/icons/models/perplexity.svg</file>
+        <file alias="phi.svg">assets/icons/models/phi.svg</file>
+        <file alias="qwen.svg">assets/icons/models/qwen.svg</file>
+        <file alias="smollm.svg">assets/icons/models/smollm.svg</file>
+        <file alias="solar.svg">assets/icons/models/solar.svg</file>
+        <file alias="stability.svg">assets/icons/models/stability.svg</file>
+        <file alias="stepfun.svg">assets/icons/models/stepfun.svg</file>
+        <file alias="yi.svg">assets/icons/models/yi.svg</file>
+    </qresource>
+</RCC>

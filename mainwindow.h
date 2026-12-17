@@ -160,7 +160,6 @@ public:
     OllamaVersionInfo ollamaVersionInfo() const { return m_ollamaVersionInfo; }
     void setMinimumOllamaVersion(const QString &version);
     void refreshOllamaVersion();
-    void refreshBackendVersion();
 
 protected:
     bool eventFilter(QObject *watched, QEvent *event) override;
@@ -184,7 +183,6 @@ private slots:
     void onCommandFinished(const QString &command, bool ok, int httpStatus, const QString &message);
     void onOllamaVersionReceived(const OllamaVersionInfo &info);
     void onOllamaVersionFailed(const QString &message);
-    void onBackendVersionReceived(int httpStatus, const QByteArray &data, const QString &error);
     void updateOllamaVersionStatus();
     void updateOllamaVersionLabel();
 
@@ -364,12 +362,6 @@ private:
     bool m_readingAttachments = false;
     QList<PendingAttachment> m_lastReadAttachments;
     bool m_modelFixPending = false;
-
-    // ollama-tui backend version state.
-    QString m_backendVersion;
-    bool m_backendVersionChecked = false;
-    bool m_backendVersionCompatible = true;
-    QString m_backendVersionErrorText;
 
     // Ollama server version / compatibility state.
     QString m_ollamaServerUrl;

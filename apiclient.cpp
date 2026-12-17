@@ -363,24 +363,6 @@ void ApiClient::fetchOllamaVersion()
     });
 }
 
-void ApiClient::fetchBackendVersion()
-{
-    QNetworkReply *reply = getJson(QStringLiteral("/api/version"));
-    connect(reply, &QNetworkReply::finished, this, [this, reply]() {
-        const QByteArray data = reply->readAll();
-        const int httpStatus = reply->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
-        const bool netError = reply->error() != QNetworkReply::NoError;
-        const QString errText = reply->errorString();
-        reply->deleteLater();
-
-        if (netError) {
-            emit backendVersionReceived(0, QByteArray(), errText);
-            return;
-        }
-        emit backendVersionReceived(httpStatus, data, QString());
-    });
-}
-
 void ApiClient::fetchCloudModels(const QString &backend)
 {
     const QString b = backend.toLower();

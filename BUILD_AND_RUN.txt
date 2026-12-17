@@ -1,0 +1,13 @@
+Clean build from this folder only.
+
+1. Extract this zip into a new folder.
+2. Open a terminal in that folder.
+3. Configure:
+   cmake -S . -B build -DCAMEL_BUILD_TEST=ON
+4. Build:
+   cmake --build build -j4
+5. Run:
+   ./build/camel
+
+If you still see a large SYSTEM MONITOR page, you are running an old executable.
+Search this source for "SYSTEM MONITOR": it should not be found.
