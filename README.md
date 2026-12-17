@@ -184,4 +184,4 @@ XDG_DATA_HOME=/tmp/camel-real-home CAMEL_TEST_REAL=1 QT_QPA_PLATFORM=offscreen .
 
 ## License
 
-MIT — see `LICENSE` if present in your distribution.
+GPLv3 — see `LICENSE` if present in your distribution.
