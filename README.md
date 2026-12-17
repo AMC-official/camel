@@ -16,6 +16,7 @@ Camel is a thin desktop client for the `ollama-tui --api` engine. It never runs 
 - Streams replies over NDJSON and renders Markdown (headings, lists, code blocks with Copy, links, and more).
 - Multiple backends: Ollama, OpenRouter, and OpenAI, with model lists and capability badges.
 - Attach files and images; drag and drop onto the composer.
+- a native, integrated text editor AND viewer called **Alpaca**
 - Saved chats with auto-naming after the first reply.
 - Context meter that updates while you type and while a reply streams.
 - Console with timestamped, colour-coded output and command history.
